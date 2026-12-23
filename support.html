@@ -20,7 +20,9 @@
         .card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 28px; margin-bottom: 18px; }
         h1 { font-size: 30px; font-weight: 800; margin-bottom: 8px; }
         h2 { font-size: 17px; font-weight: 700; color: var(--gold); margin-bottom: 10px; }
-        p { color: rgba(255,255,255,0.85); font-size: 14px; margin-bottom: 10px; }
+        p, li { color: rgba(255,255,255,0.85); font-size: 14px; margin-bottom: 10px; }
+        ul { padding-left: 18px; }
+        .muted { color: var(--muted); font-size: 12px; margin-bottom: 20px; }
         .btn { display: inline-block; background: var(--gold); color: #000; font-weight: 700; font-size: 13px; text-decoration: none; padding: 10px 18px; border-radius: 999px; margin-top: 6px; }
         a { color: var(--gold); }
     </style>
@@ -37,34 +39,64 @@
 
     <div id="content-en">
         <h1>OnCue Support</h1>
+        <p class="muted">Help &amp; FAQ for iOS, iPadOS, macOS, Android &amp; Android TV / Google TV</p>
         <div class="card">
             <h2>Stream Playback &amp; Player Engine</h2>
-            <p>If a specific channel or movie fails to load or has out-of-sync audio, switch between <strong>OnCue Metal (MPV)</strong> and <strong>Apple Native (AVKit)</strong> in <strong>Settings → General &amp; Player</strong> or tap <strong>Switch Engine</strong> on the error screen.</p>
+            <p><strong>Apple (iOS, iPadOS, macOS):</strong> If a channel or movie fails to load or has out-of-sync audio, switch between <strong>OnCue Metal (MPV)</strong> and <strong>Apple Native (AVKit)</strong> in <strong>Settings → General &amp; Player</strong> or tap <strong>Switch Engine</strong> on the error screen.</p>
+            <p><strong>Android &amp; Android TV:</strong> Playback is powered by <strong>Media3 ExoPlayer</strong> with automatic fallback URL retry, track selection (audio/subtitle), aspect ratio controls, and playback speed adjustments.</p>
         </div>
         <div class="card">
-            <h2>Picture-in-Picture (PiP)</h2>
-            <p>VOD streams (.mp4 / .m3u8) enter PiP instantaneously. Live MPEG-TS streams may take 2–4 seconds on initial handoff while synchronizing the first keyframe segment.</p>
+            <h2>Android TV Remote Controls</h2>
+            <ul>
+                <li><strong>OK / Center / Play-Pause:</strong> Toggle play/pause or select the focused item.</li>
+                <li><strong>Left / Right:</strong> Seek backward / forward (±10s) during playback.</li>
+                <li><strong>Channel Up / Down:</strong> Switch between live channels quickly.</li>
+                <li><strong>Back:</strong> Dismiss overlays or return to the previous screen.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>Picture-in-Picture (PiP) &amp; Multi-View</h2>
+            <p>VOD streams (.mp4 / .m3u8) enter PiP instantaneously on Apple and Android devices. Live MPEG-TS streams may take 2–4 seconds on initial handoff while synchronizing the first keyframe segment. Multi-View supports watching 1, 2, or 4 live streams simultaneously with single active audio focus.</p>
+        </div>
+        <div class="card">
+            <h2>Clearing Cache &amp; Signing Out</h2>
+            <p>You can clear cached catalogs, EPG data, watch history, or sign out and wipe stored credentials at any time inside <strong>Settings → Account &amp; Storage</strong> (or <strong>Settings → Storage &amp; History</strong> on Android).</p>
         </div>
         <div class="card">
             <h2>Report an Issue / Contact</h2>
-            <p>Need help or want to report a bug? Open a support ticket on our official tracker and include your device model and app version.</p>
+            <p>Need help or want to report a bug? Open a support ticket on our official tracker and include your platform (iOS, macOS, Android, or Android TV), device model, and app version.</p>
             <a class="btn" href="https://github.com/bugragormus/OnCue-Releases/issues/new" target="_blank">Open Support Ticket</a>
         </div>
     </div>
 
     <div id="content-tr" style="display:none;">
         <h1>OnCue Destek Merkezi</h1>
+        <p class="muted">iOS, iPadOS, macOS, Android ve Android TV / Google TV için Yardım &amp; SSS</p>
         <div class="card">
             <h2>Yayın Oynatma ve Motor Seçimi</h2>
-            <p>Bir kanal veya film açılmıyorsa ya da ses senkronu bozuluyorsa <strong>Ayarlar → Genel &amp; Oynatıcı</strong> altından veya hata ekranındaki <strong>Motoru Değiştir</strong> seçeneğinden <strong>MPV</strong> ve <strong>AVKit</strong> arasında geçiş yapabilirsiniz.</p>
+            <p><strong>Apple (iOS, iPadOS, macOS):</strong> Bir kanal veya film açılmıyorsa ya da ses senkronu bozuluyorsa <strong>Ayarlar → Genel &amp; Oynatıcı</strong> altından veya hata ekranındaki <strong>Motoru Değiştir</strong> seçeneğinden <strong>MPV</strong> ve <strong>AVKit</strong> arasında geçiş yapabilirsiniz.</p>
+            <p><strong>Android &amp; Android TV:</strong> Oynatma, otomatik yedek URL denemesi, ses/altyazı seçimi, ekran oranı ve hız kontrolleriyle <strong>Media3 ExoPlayer</strong> tarafından desteklenir.</p>
         </div>
         <div class="card">
-            <h2>Resim İçinde Resim (PiP)</h2>
-            <p>Dizi ve filmler anında PiP moduna geçer. Canlı yayınlarda Apple PiP katmanının ilk anahtar kareyi (keyframe) yakalaması yayıncı akışına bağlı olarak 2–4 saniye sürebilir.</p>
+            <h2>Android TV Kumanda Kısayolları</h2>
+            <ul>
+                <li><strong>OK / Orta Tuş / Oynat-Duraklat:</strong> Oynat/duraklat veya odaktaki öğeyi açar.</li>
+                <li><strong>Sol / Sağ:</strong> Oynatma sırasında 10 saniye geri / ileri sarar.</li>
+                <li><strong>Kanal Yukarı / Aşağı:</strong> Canlı kanallar arasında hızlı geçiş yapar.</li>
+                <li><strong>Geri:</strong> Katmanları kapatır veya önceki ekrana döner.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>Resim İçinde Resim (PiP) &amp; Çoklu Ekran</h2>
+            <p>Dizi ve filmler Apple ve Android cihazlarda anında PiP moduna geçer. Canlı yayınlarda ilk anahtar karenin (keyframe) yakalanması yayıncı akışına bağlı olarak 2–4 saniye sürebilir. Çoklu Ekran (Multi-View) aynı anda 1, 2 veya 4 canlı yayını tek aktif ses odağıyla izlemenizi sağlar.</p>
+        </div>
+        <div class="card">
+            <h2>Önbellek Temizleme ve Çıkış Yapma</h2>
+            <p>Önbellekteki katalog, EPG verisi, izleme geçmişi ve kayıtlı giriş bilgilerini istediğiniz zaman <strong>Ayarlar → Hesap ve Depolama</strong> (Android’de <strong>Ayarlar → Depolama ve Geçmiş</strong>) alanından temizleyebilirsiniz.</p>
         </div>
         <div class="card">
             <h2>Sorun Bildir / İletişim</h2>
-            <p>Yardım almak veya hata bildirmek için destek kaydı açabilir, cihaz modeliniz ile uygulama sürümünü ekleyebilirsiniz.</p>
+            <p>Yardım almak veya hata bildirmek için destek kaydı açabilir; platformunuzu (iOS, macOS, Android veya Android TV), cihaz modeliniz ve uygulama sürümünü ekleyebilirsiniz.</p>
             <a class="btn" href="https://github.com/bugragormus/OnCue-Releases/issues/new" target="_blank">Destek Talebi Oluştur</a>
         </div>
     </div>
