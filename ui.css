@@ -390,3 +390,8 @@ details p,.legal p{line-height:1.8;max-width:720px;padding-bottom:28px}
 .matrix td{color:#d2d6de}
 .matrix td strong{color:#fff;font-weight:700}
 .matrix tr:last-child td{border-bottom:0}
+
+.device.real-mac-native{display:block;max-width:960px;margin-inline:auto;border:1px solid #ffffff2b;border-radius:14px;overflow:hidden;box-shadow:0 28px 72px #000b;background:#0c0d10}
+.real-mac-native>img{width:100%;height:auto;display:block}
+.device.real-ipad{display:block;max-width:620px;margin-inline:auto;border:9px solid #24262d;border-radius:26px;overflow:hidden;box-shadow:0 26px 66px #000b,0 0 0 1px #ffffff26;background:#000}
+.real-ipad>img{width:100%;height:auto;display:block}
