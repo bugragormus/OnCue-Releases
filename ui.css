@@ -369,3 +369,14 @@ details p,.legal p{line-height:1.8;max-width:720px;padding-bottom:28px}
  .hero .intro p{max-width:355px}
  .intro p{color:#f3f4f6}
 }
+
+/* real-preview-frames */
+.device.real-mac{display:flex;flex-direction:column;background:#0c0d10;max-width:780px;margin-inline:auto;border:1px solid #ffffff30;border-radius:1.4cqw;overflow:hidden}
+.real-mac .mactop{display:flex;align-items:center;padding:1.05cqw 1.4cqw;background:#191a1f;border-bottom:1px solid #ffffff12;position:relative}
+.real-mac .mactop .traffic{margin:0}
+.real-mac .mactop span{position:absolute;left:50%;transform:translateX(-50%);font-size:1.15cqw;font-weight:700;color:#b5b8c1}
+.real-mac>img{width:100%;height:auto;max-height:540px;object-fit:cover;object-position:top center}
+.device.real-phone{width:min(290px,78vw);padding:0;border:7px solid #2b2d34;border-radius:36px;overflow:hidden;box-shadow:0 24px 60px #000a,0 0 0 1px #ffffff26}
+.real-phone>img{width:100%;height:auto;display:block}
+.device.real-tv{border:8px solid #1e1f24;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px #000a,0 0 0 1px #ffffff26;background:#000}
+.real-tv>img{width:100%;height:auto;display:block}
