@@ -380,3 +380,13 @@ details p,.legal p{line-height:1.8;max-width:720px;padding-bottom:28px}
 .real-phone>img{width:100%;height:auto;display:block}
 .device.real-tv{border:8px solid #1e1f24;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px #000a,0 0 0 1px #ffffff26;background:#000}
 .real-tv>img{width:100%;height:auto;display:block}
+
+/* real-matrix */
+.extra-cols{margin-top:0;padding-top:34px;border-top:1px solid #ffffff12}
+.matrix-wrap{margin-top:28px;overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.matrix{width:100%;min-width:640px;border-collapse:collapse;font-size:14px}
+.matrix th,.matrix td{padding:15px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.matrix th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:750}
+.matrix td{color:#d2d6de}
+.matrix td strong{color:#fff;font-weight:700}
+.matrix tr:last-child td{border-bottom:0}
